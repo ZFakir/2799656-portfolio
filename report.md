@@ -1,0 +1,1 @@
+I learned the basics of git and git commands. I learned how to structure semantic HTML. I learned what CSS stands for (cascading style sheets).
